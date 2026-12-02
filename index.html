@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Бесконечный тест по фразам для английского summary с русским переводом и примерами.">
+  <title>Саммари — РОТАЗ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="lesson.js" defer></script>
+  <script src="quiz.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#lesson">К упражнению</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#start" aria-label="РОТАЗ, на главную">
+        <span>Р</span>
+        <svg class="brand-face" viewBox="0 0 170 170" aria-hidden="true" focusable="false">
+          <path fill-rule="evenodd" d="M0 0h170v170H0zM33 33v104h104V33z"/>
+          <path d="M36 54h34v12H36zM97 52l33-12 4 10-33 14zM46 69h15v15H46zM108 69h15v15h-15zM55 93h53v11H55z"/>
+        </svg>
+        <span>ТАЗ</span>
+      </a>
+      <span class="masthead-title">Английский / Саммари</span>
+      <span class="version">0.3</span>
+    </div>
+  </header>
+  <div class="shell">
+    <section class="hero" id="start" aria-labelledby="title">
+      <div class="visual" aria-hidden="true">
+        <div class="paper paper-back"></div>
+        <div class="paper paper-front"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="corner corner-tl"></div><div class="corner corner-br"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow">Английские фразы</p>
+        <h1 id="title">Саммари<span>.</span></h1>
+        <p class="hero-description">Выучи фразы для summary. Выбирай перевод, вспоминай английский и повторяй сложные фразы.</p>
+        <div class="hero-actions"><a class="button primary" id="start-button" href="#phrases">Начать тест</a><button type="button" class="button quiet" id="jump-mock">Открыть пробу</button></div>
+      </div>
+    </section>
+    <div class="layout">
+      <aside class="route" aria-label="Маршрут интенсива">
+        <div class="route-head"><h2>Маршрут</h2><span id="progress-label">0 / 7</span></div>
+        <progress id="progress" max="7" value="0" aria-label="Завершённые этапы"></progress>
+        <nav id="route" aria-label="Этапы"></nav>
+      </aside>
+      <main class="panel" id="lesson" tabindex="-1"></main>
+    </div>
+    <footer><span>РОТАЗ</span><span id="storage-note">Черновики и прогресс хранятся в этом браузере</span></footer>
+  </div>
+</body>
+</html>
